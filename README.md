@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Sreevishnu Sudeep
 
-<!--
-**airfoil-achilles/airfoil-achilles** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech student in **Engineering & Computational Mechanics** at **MNNIT Allahabad**, focused on **CFD, FEA, and structural simulation**.
 
-Here are some ideas to get you started:
+### Tools & Stack
+* **Simulation & CAD:** Abaqus/CAE, Ansys Fluent, Ansys LS-DYNA, SolidWorks, AutoCAD, Onshape, SimScale
+* **Programming & Numerical Methods:** Python (NumPy, Matplotlib, Pandas, OpenCV, NLTK), MATLAB, LaTeX
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Achievements & Competitions
+* **Suzuki Igniters Challenge 2026:** Competed in Round 1 (B.Tech Engineering Track)
+* **Bajaj TORQ Challenge 2026:** Qualified for Round 2
+* **Participant of TATA Elxsi Teleport 2026**
+### Connect
+* LinkedIn: [Sreevishnu Sudeep](https://www.linkedin.com/in/sreevishnu-sudeep-4a5465331)
+* Email: sreevishnusudeep@gmail.com
